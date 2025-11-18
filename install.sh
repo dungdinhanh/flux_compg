@@ -8,3 +8,5 @@ pip install -U diffusers
 
 pip install accelerator
 
+pip install pytorch-lightning
+
